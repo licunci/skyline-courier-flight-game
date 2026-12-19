@@ -1,0 +1,23 @@
+html,
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: #060b18;
+  overflow: hidden;
+}
+
+#game {
+  display: block;
+  width: 100vw;
+  height: 100vh;
+  touch-action: none;
+  cursor: crosshair;
+}
+
+noscript {
+  color: #eaf5ff;
+  font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  padding: 2rem;
+  display: block;
+}
